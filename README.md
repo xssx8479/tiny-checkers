@@ -34,6 +34,16 @@ From the competition kit directory:
 
     node cli/makefun.mjs grade-local --kit . --bot <this repository> --driver process
 
+## Local results
+
+Practice trials on the kit's process driver (Python 3.12 locally; the
+server runs 3.13), king value 300, 16,000 nodes a move:
+
+- trial-0: Elo 1254, 7 wins / 14 draws / 3 losses
+- trial-1: Elo 1220, 2 wins / 17 draws / 5 losses
+- trial-2: Elo 1184, 3 wins / 15 draws / 6 losses
+- mean Elo 1219 over the three trials (90% interval 1160–1278)
+
 ## Licence
 
 MIT, see LICENSE. Written from scratch for this competition; no engine code
