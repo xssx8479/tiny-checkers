@@ -1,5 +1,11 @@
 # Tiny checkers engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/xssx8479/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/xssx8479/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+Entered in the [make.fun tiny-checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201): the strongest checkers engine in 4 KB of Python.
+
 A checkers (English draughts, OpenSpiel dialect) engine in one Python file
 of 3,971 bytes. `main.py` is a self-unpacking lzma payload: the engine source
 is compressed inside it and executed from its own bytes; no other file is
